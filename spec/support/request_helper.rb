@@ -1,4 +1,4 @@
-module RequestSpecHelper
+module RequestHelper
   include Warden::Test::Helpers
 
   def self.included(base)
