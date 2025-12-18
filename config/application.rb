@@ -47,5 +47,17 @@ module BaseRailsApp
       g.system_tests false
       g.view_specs false
     end
+
+    # Devise config
+    config.to_prepare do
+      Devise::SessionsController.layout "auth"
+      # DeviseInvitable::RegistrationsController.layout "auth"
+      # Devise::InvitationsController.layout "auth"
+      Devise::RegistrationsController.layout "auth"
+      Devise::ConfirmationsController.layout "auth"
+      Devise::UnlocksController.layout "auth"
+      Devise::PasswordsController.layout "auth"
+      Devise::MailerController.layout "auth"
+    end
   end
 end
