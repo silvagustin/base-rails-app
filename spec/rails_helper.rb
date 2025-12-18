@@ -67,7 +67,7 @@ RSpec.configure do |config|
   # config.filter_gems_from_backtrace("gem name")
 
   # Comment this line if you prefer prepending 'FactoryBot.' before any FactoryBot method
-  config.include FactoryBot::Syntax::Methods
+  # config.include FactoryBot::Syntax::Methods
 
   config.include RequestHelper, type: :request
 end
