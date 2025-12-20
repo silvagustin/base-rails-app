@@ -46,6 +46,9 @@ gem "devise"
 # Gives letter_opener an interface for browsing sent emails [https://github.com/fgrehm/letter_opener_web]
 gem "letter_opener_web"
 
+# Utility-first CSS framework packed with classes that can be composed to build any design [https://github.com/rails/tailwindcss-rails]
+gem "tailwindcss-rails", "~> 4.4"
+
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
